@@ -1,6 +1,6 @@
 # Veille Underground — Dossier de mise en œuvre SOC (CAC40/FTSE100/DAX)
 
-Nov 26, 2026 · @Genovefa
+Nov 26, 2026 · @November-Squad
 
 ## 1. Synthèse pour la direction
 
