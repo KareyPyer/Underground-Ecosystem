@@ -1,4 +1,4 @@
-Voici une analyse structurée du document fourni, traduite en un ensemble de requêtes OSINT (Open Source Intelligence) ciblées. L'objectif est d'identifier les infrastructures exposées sur Internet qui correspondent aux vecteurs d'attaque décrits dans le rapport : **serveurs d'inférence LLM, serveurs MCP (Model Context Protocol), bases de données vectorielles (RAG) et environnements de développement agentiques**.
+Voici un ensemble de requêtes OSINT (Open Source Intelligence) ciblées. L'objectif est d'identifier les infrastructures exposées sur Internet qui correspondent aux vecteurs d'attaque: **serveurs d'inférence LLM, serveurs MCP (Model Context Protocol), bases de données vectorielles (RAG) et environnements de développement agentiques**.
 
 ---
 
